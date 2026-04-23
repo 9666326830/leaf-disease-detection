@@ -1,6 +1,0 @@
-train: ./images/train
-val: ./images/valid
-test: ./images/test
-
-nc: 4
-names: ['Black_rot', 'Cedar rust', 'Scab', 'healthy']
