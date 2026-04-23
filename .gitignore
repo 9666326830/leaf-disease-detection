@@ -1,6 +1,6 @@
 datasets/
-*.h5
-*.pt
-*.zip
-*.pth
+.h5
+.pt
+.zip
+.pth
 .ipynb_checkpoints/
