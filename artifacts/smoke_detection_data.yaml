@@ -1,0 +1,11 @@
+path: D:/downloads/Detection of Apple Plant Diseases/Detection of Apple Plant Diseases/detection_notebook/yolov8
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names:
+  0: Apple Scab
+  1: Black Rot
+  2: Cedar Apple Rust
+  3: Healthy

@@ -1,0 +1,14 @@
+{
+  "source_best_weights": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\runs\\detection\\baseline_cpu_20ep\\weights\\best.pt",
+  "exported_model": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\models\\detector.pt",
+  "data_yaml": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\datasets\\detection\\data.yaml",
+  "classes": [
+    "Apple Scab",
+    "Black Rot",
+    "Cedar Apple Rust",
+    "Healthy"
+  ],
+  "epochs": 20,
+  "imgsz": 320,
+  "batch": 8
+}

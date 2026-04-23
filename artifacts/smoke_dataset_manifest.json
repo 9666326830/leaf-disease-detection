@@ -1,0 +1,32 @@
+{
+  "classification_root": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\Data",
+  "classes": [
+    "Apple Scab",
+    "Black Rot",
+    "Cedar Apple Rust",
+    "Healthy"
+  ],
+  "classification_counts": {
+    "train": {
+      "Apple Scab": 2016,
+      "Black Rot": 1987,
+      "Cedar Apple Rust": 1760,
+      "Healthy": 2008
+    },
+    "val": {
+      "Apple Scab": 453,
+      "Black Rot": 447,
+      "Cedar Apple Rust": 396,
+      "Healthy": 451
+    },
+    "test": {
+      "Apple Scab": 51,
+      "Black Rot": 50,
+      "Cedar Apple Rust": 44,
+      "Healthy": 51
+    }
+  },
+  "detection_root": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\detection_notebook\\yolov8",
+  "detection_yaml": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\artifacts\\smoke_detection_data.yaml",
+  "detection_layout_ready": true
+}

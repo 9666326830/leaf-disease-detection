@@ -1,0 +1,86 @@
+{
+  "model_name": "mobilenet_v3_small",
+  "image_size": 224,
+  "epochs": 10,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "device": "cpu",
+  "best_val_accuracy": 0.9822552947910704,
+  "test_metrics": {
+    "loss": 0.08471123812911656,
+    "accuracy": 0.9642857142857143
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6417391647658681,
+      "train_accuracy": 0.7432762836185819,
+      "val_loss": 1.7017561467497706,
+      "val_accuracy": 0.2593016599885518
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.31999963912559193,
+      "train_accuracy": 0.8867584609445374,
+      "val_loss": 2.0423315835271176,
+      "val_accuracy": 0.35374928448769316
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.23662406054262242,
+      "train_accuracy": 0.9157122635439454,
+      "val_loss": 0.09907184611247884,
+      "val_accuracy": 0.9685174585002863
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.21245155222939258,
+      "train_accuracy": 0.928451936687685,
+      "val_loss": 0.32360878901416995,
+      "val_accuracy": 0.9198626216370922
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.15640302630806044,
+      "train_accuracy": 0.9433792304722687,
+      "val_loss": 0.09876928407257464,
+      "val_accuracy": 0.9622209502003435
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.13495823154481218,
+      "train_accuracy": 0.9530304980054047,
+      "val_loss": 0.2541949903695864,
+      "val_accuracy": 0.9450486548368632
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.1244303489748924,
+      "train_accuracy": 0.957920473555527,
+      "val_loss": 0.09064696434023377,
+      "val_accuracy": 0.9673726388093875
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.11437281184718195,
+      "train_accuracy": 0.9610088791661305,
+      "val_loss": 0.3529751057073549,
+      "val_accuracy": 0.8849456210646823
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.10333680653645716,
+      "train_accuracy": 0.9624243984043238,
+      "val_loss": 1.9539270901278225,
+      "val_accuracy": 0.7046365197481397
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.09395827589049147,
+      "train_accuracy": 0.9678291082228799,
+      "val_loss": 0.05214921814060605,
+      "val_accuracy": 0.9822552947910704
+    }
+  ],
+  "output_model": "D:\\downloads\\Detection of Apple Plant Diseases\\Detection of Apple Plant Diseases\\models\\classifier.pt"
+}

@@ -1,0 +1,186 @@
+{
+  "accuracy": 0.7633769322235434,
+  "macro_avg": {
+    "precision": 0.20231416832883348,
+    "recall": 0.2476685509196849,
+    "f1_score": 0.21259151093058562,
+    "support": 2523
+  },
+  "weighted_avg": {
+    "precision": 0.7585832464503932,
+    "recall": 0.7633769322235434,
+    "f1_score": 0.7583208084292915,
+    "support": 2523
+  },
+  "per_class": {
+    "Apple Scab": {
+      "precision": 0.7977315689981096,
+      "recall": 0.7116357504215851,
+      "f1_score": 0.7522281639928698,
+      "support": 593
+    },
+    "Bell_pepper leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 7
+    },
+    "Bell_pepper leaf spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 8
+    },
+    "Black Rot": {
+      "precision": 0.8297101449275363,
+      "recall": 0.8312159709618875,
+      "f1_score": 0.8304623753399819,
+      "support": 551
+    },
+    "Blueberry leaf": {
+      "precision": 0.26666666666666666,
+      "recall": 0.3076923076923077,
+      "f1_score": 0.28571428571428575,
+      "support": 13
+    },
+    "Cedar Apple Rust": {
+      "precision": 0.8139097744360902,
+      "recall": 0.8200757575757576,
+      "f1_score": 0.8169811320754717,
+      "support": 528
+    },
+    "Cherry leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 5
+    },
+    "Corn Gray leaf spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 8
+    },
+    "Corn leaf blight": {
+      "precision": 0.28,
+      "recall": 0.3333333333333333,
+      "f1_score": 0.30434782608695654,
+      "support": 21
+    },
+    "Corn rust leaf": {
+      "precision": 0.24324324324324326,
+      "recall": 0.6,
+      "f1_score": 0.34615384615384615,
+      "support": 15
+    },
+    "Healthy": {
+      "precision": 0.8854003139717426,
+      "recall": 0.9527027027027027,
+      "f1_score": 0.9178193653376729,
+      "support": 592
+    },
+    "Peach leaf": {
+      "precision": 0.15789473684210525,
+      "recall": 0.23076923076923078,
+      "f1_score": 0.18749999999999997,
+      "support": 13
+    },
+    "Potato leaf early blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 13
+    },
+    "Potato leaf late blight": {
+      "precision": 0.13333333333333333,
+      "recall": 0.18181818181818182,
+      "f1_score": 0.15384615384615383,
+      "support": 11
+    },
+    "Raspberry leaf": {
+      "precision": 0.15384615384615385,
+      "recall": 0.2857142857142857,
+      "f1_score": 0.2,
+      "support": 14
+    },
+    "Soybean leaf": {
+      "precision": 0.3333333333333333,
+      "recall": 0.125,
+      "f1_score": 0.18181818181818182,
+      "support": 8
+    },
+    "Squash Powdery mildew leaf": {
+      "precision": 0.16,
+      "recall": 0.2857142857142857,
+      "f1_score": 0.20512820512820512,
+      "support": 14
+    },
+    "Strawberry leaf": {
+      "precision": 0.21875,
+      "recall": 0.5833333333333334,
+      "f1_score": 0.31818181818181823,
+      "support": 12
+    },
+    "Tomato Early blight leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 10
+    },
+    "Tomato Septoria leaf spot": {
+      "precision": 0.10526315789473684,
+      "recall": 0.4,
+      "f1_score": 0.16666666666666666,
+      "support": 15
+    },
+    "Tomato leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 6
+    },
+    "Tomato leaf bacterial spot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 12
+    },
+    "Tomato leaf late blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 11
+    },
+    "Tomato leaf mosaic virus": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 7
+    },
+    "Tomato leaf yellow virus": {
+      "precision": 0.2857142857142857,
+      "recall": 0.2857142857142857,
+      "f1_score": 0.2857142857142857,
+      "support": 7
+    },
+    "Tomato mold leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 11
+    },
+    "grape leaf": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 9
+    },
+    "grape leaf black rot": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 9
+    }
+  },
+  "validation_loss": 0.7588832244200221
+}
